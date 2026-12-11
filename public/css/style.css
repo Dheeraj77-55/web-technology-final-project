@@ -1,0 +1,49 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    margin: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.nav {
+    margin-bottom: 10px;
+}
+
+.msg-error {
+    color: #b00000;
+}
+
+.msg-success {
+    color: #006400;
+}
+
+.article-item {
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.pager-links {
+    margin-top: 12px;
+}
+
+.pager-links a,
+.pager-links strong {
+    margin-right: 8px;
+}
+
+.inline-form {
+    display: inline;
+}
